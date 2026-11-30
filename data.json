@@ -5610,6 +5610,22 @@
       "channel": "",
       "notes": "",
       "updated_at": "2026-11-27"
+    },
+    {
+      "id": 150,
+      "member_id": 27,
+      "date": "2026-11-30",
+      "total_amount": 35,
+      "amount": 30,
+      "points_used": 100,
+      "discount": 5,
+      "payment": "Bizum",
+      "order": "",
+      "occasion": "",
+      "product_type": "",
+      "channel": "",
+      "notes": "",
+      "updated_at": "2026-11-30"
     }
   ],
   "seasonal": [
