@@ -3336,6 +3336,30 @@
       "notes": "",
       "created_at": "2026-12-07",
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": 138,
+      "name": "Renato",
+      "phone": "650827060",
+      "email": "",
+      "birthday": "",
+      "customer_type": "Particular",
+      "language": "",
+      "city": "",
+      "postal_code": "",
+      "source": "",
+      "preferred_contact": "",
+      "preferred_flowers": "",
+      "preferred_colors": "",
+      "budget": "",
+      "anniversary": "",
+      "marketing_consent": false,
+      "marketing_consent_updated_at": "2026-12-07",
+      "level": "",
+      "status": "active",
+      "notes": "",
+      "created_at": "2026-12-07",
+      "updated_at": "2026-12-07"
     }
   ],
   "member_transactions": [
