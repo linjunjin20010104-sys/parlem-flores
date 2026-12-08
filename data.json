@@ -3360,6 +3360,30 @@
       "notes": "",
       "created_at": "2026-12-07",
       "updated_at": "2026-12-07"
+    },
+    {
+      "id": 139,
+      "name": "Pablo Albalat Piquer",
+      "phone": "635708959",
+      "email": "",
+      "birthday": "",
+      "customer_type": "Particular",
+      "language": "",
+      "city": "",
+      "postal_code": "",
+      "source": "",
+      "preferred_contact": "",
+      "preferred_flowers": "",
+      "preferred_colors": "",
+      "budget": "",
+      "anniversary": "",
+      "marketing_consent": false,
+      "marketing_consent_updated_at": "2026-12-08",
+      "level": "",
+      "status": "active",
+      "notes": "",
+      "created_at": "2026-12-08",
+      "updated_at": "2026-12-08"
     }
   ],
   "member_transactions": [
