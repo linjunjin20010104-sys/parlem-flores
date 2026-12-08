@@ -5938,6 +5938,22 @@
       "channel": "",
       "notes": "",
       "updated_at": "2026-12-08"
+    },
+    {
+      "id": 160,
+      "member_id": 140,
+      "date": "2026-12-08",
+      "total_amount": 60,
+      "amount": 60,
+      "points_used": 0,
+      "discount": 0,
+      "payment": "Bizum",
+      "order": "",
+      "occasion": "",
+      "product_type": "",
+      "channel": "",
+      "notes": "",
+      "updated_at": "2026-12-08"
     }
   ],
   "seasonal": [
