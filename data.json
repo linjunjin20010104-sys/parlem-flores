@@ -3528,6 +3528,30 @@
       "notes": "",
       "created_at": "2026-12-10",
       "updated_at": "2026-12-10"
+    },
+    {
+      "id": 146,
+      "name": "Sebastian Cammach",
+      "phone": "608029655",
+      "email": "",
+      "birthday": "",
+      "customer_type": "Particular",
+      "language": "",
+      "city": "",
+      "postal_code": "",
+      "source": "",
+      "preferred_contact": "",
+      "preferred_flowers": "",
+      "preferred_colors": "",
+      "budget": "",
+      "anniversary": "",
+      "marketing_consent": false,
+      "marketing_consent_updated_at": "2026-12-11",
+      "level": "",
+      "status": "active",
+      "notes": "",
+      "created_at": "2026-12-11",
+      "updated_at": "2026-12-11"
     }
   ],
   "member_transactions": [
