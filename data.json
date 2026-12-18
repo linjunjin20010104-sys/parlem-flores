@@ -6474,6 +6474,22 @@
       "channel": "",
       "notes": "",
       "updated_at": "2026-12-17"
+    },
+    {
+      "id": 174,
+      "member_id": 47,
+      "date": "2026-12-18",
+      "total_amount": 65,
+      "amount": 65,
+      "points_used": 0,
+      "discount": 0,
+      "payment": "Bizum",
+      "order": "",
+      "occasion": "",
+      "product_type": "",
+      "channel": "",
+      "notes": "",
+      "updated_at": "2026-12-18"
     }
   ],
   "seasonal": [
